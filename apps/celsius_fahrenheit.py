@@ -2,9 +2,9 @@ import tkinter as tk
 
 
 def abrir_conversor():
-    conv_window = tk.Toplevel()
-    conv_window.title("conversor de temperatura")
-    conv_window("300x200")
+    conv_app = tk.Toplevel()
+    conv_app.title("conversor de temperatura")
+    conv_app.geometry("400x250")
 
     def convertir_a_fahrenheit():
         celsius = float(celsius_entry.get())
@@ -28,21 +28,21 @@ def abrir_conversor():
     entry_font = ('verdana', 12)
     button_font = ('verdana', 10, 'bold')
 
-    tk.Label(app, text="celsius a fahrenheit: ", font= lable_font, bg='light blue').pack(pady=5)
+    tk.Label(conv_app, text="celsius a fahrenheit: ", font= lable_font, bg='light blue').pack(pady=5)
 
-    celsius_entry = tk.Entry(app, font=entry_font)
+    celsius_entry = tk.Entry(conv_app, font=entry_font)
     celsius_entry.pack(pady=5)
-    tk.Button(app, text="Convertir a fahrenheit", font= button_font, 
+    tk.Button(conv_app, text="Convertir a fahrenheit", font= button_font, 
             command=convertir_a_fahrenheit, bg='light gray').pack(pady=5)
 
-    tk.Label(app, text="fahrenheit a celsius: ", font= lable_font, bg='light blue').pack(pady=5)
+    tk.Label(conv_app, text="fahrenheit a celsius: ", font= lable_font, bg='light blue').pack(pady=5)
 
-    fahrenheit_entry= tk.Entry(app, font=entry_font)
+    fahrenheit_entry= tk.Entry(conv_app, font=entry_font)
     fahrenheit_entry.pack(pady=5)
-    tk.Button(app, text="Convertir a celsius", font= button_font, 
+    tk.Button(conv_app, text="Convertir a celsius", font= button_font, 
             command=convertir_a_celsius, bg='light gray').pack(pady=5)
 
 
 
-    result_label = tk.Label(app, text= "Resultado: ", font=lable_font, bg='light blue')
+    result_label = tk.Label(conv_app, text= "Resultado: ", font=lable_font, bg='light blue')
     result_label.pack(pady=10)

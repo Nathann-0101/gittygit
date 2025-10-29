@@ -1,13 +1,12 @@
 # --- Contenedor de proyectos---
-# main.py
+
 import tkinter as tk
-#from apps.conversor_temperatura import abrir_conversor
-# (luego podrás importar más apps, por ejemplo otras utilidades)
+from apps.celsius_fahrenheit import abrir_conversor
 
 def main():
     root = tk.Tk()
     root.title("Panel de Aplicaciones")
-    root.geometry("400x300")
+    root.geometry("600x350")
 
     tk.Label(root, text="Selecciona una aplicación:", font=("Arial", 14)).pack(pady=10)
 
